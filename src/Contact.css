@@ -1,0 +1,101 @@
+
+.contact-container {
+  min-height: 100vh;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.BASLIK {
+  font-family: "Dixplay", sans-serif;
+  font-size: 6rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+  
+}
+
+.contact-grid {
+  font-family: "Dixplay", sans-serif;
+  display: flex;
+  flex-wrap: wrap;          
+  justify-content: center;  
+  gap: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contact-box {
+  background: #1c1c2b; 
+  padding: 20px;
+  border-radius: 12px;
+  transition: 0.3s;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  flex: 1 1 140px;
+  max-width: 180px;
+}
+
+.contact-box:hover {
+  background: #2a2a3f;
+
+  /* hover’da neon daha güçlü parlar */
+  box-shadow: 
+    0 0 20px rgba(0, 140, 255, 0.9),
+    0 0 40px rgba(0, 140, 255, 0.6),
+    0 0 60px rgba(0, 140, 255, 0.4);
+
+  transform: scale(0.95); /* MOUSEYI GETIRINCE BUYUME KUCULME */
+}
+
+.odeme-yontemi {
+  margin-top: 60px;
+}
+
+.odeme-yontemi h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+  font-family: "Dixplay", sans-serif;
+  
+}
+
+.payment-box {
+  background: linear-gradient(90deg, #1a1a2d, #10101c);
+  border: 1px solid #444;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 500px;
+  margin: 0 auto;
+    box-shadow: 
+    0 0 20px rgba(0, 140, 255, 0.9),
+    0 0 40px rgba(0, 140, 255, 0.6),
+    0 0 60px rgba(0, 140, 255, 0.4);
+}
+
+.payment-box p {
+  margin: 5px 0;
+  font-size: 1.1rem;
+}
+
+.payment-box small {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: gray;
+}
+
+.uyari {
+  margin-top: 10px;
+  color: red;
+  font-weight: bold;
+}
+
+

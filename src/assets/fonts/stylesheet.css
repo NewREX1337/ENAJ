@@ -1,0 +1,24 @@
+@font-face {
+    font-family: 'Dixplay';
+    src: url('Dixplay-Rg.eot');
+    src: local('Dixplay'), local('Dixplay-Rg'),
+        url('Dixplay-Rg.eot?#iefix') format('embedded-opentype'),
+        url('Dixplay-Rg.woff2') format('woff2'),
+        url('Dixplay-Rg.woff') format('woff'),
+        url('Dixplay-Rg.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Dixplay';
+    src: url('Dixplay-Bk.eot');
+    src: local('Dixplay Black'), local('Dixplay-Bk'),
+        url('Dixplay-Bk.eot?#iefix') format('embedded-opentype'),
+        url('Dixplay-Bk.woff2') format('woff2'),
+        url('Dixplay-Bk.woff') format('woff'),
+        url('Dixplay-Bk.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+}
+

@@ -1,0 +1,130 @@
+.portfolio-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; 
+  text-align: center;
+  color: white;
+}
+
+.portfolio-sub {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.portfolio-title {
+  font-size: 48px;
+  font-weight: 800;
+  margin: 10px 0;
+}
+
+.portfolio-links {
+  margin-top: 10px;
+  display: flex;
+  gap: 20px; /* linkler arası boşluk */
+}
+
+.portfolio-links a {
+  text-decoration: none;
+  color: #8ca3ff;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+
+/* "Portfolio" başlığı: Dixplay Regular */
+.portfolio-sub {
+  font-family: "Dixplay", sans-serif;
+  font-weight: 400; /* Regular */
+  font-size: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.BASLIK {
+  font-family: "Dixplay", sans-serif;   
+  font-weight: 700;       
+  font-size: 6rem;
+  margin: 0;
+}
+
+
+
+.portfolio-links a {
+    font-family: "Dixplay", sans-serif;
+  margin-right: 1rem;
+  text-decoration: none;
+  color: inherit;
+  font-size: 2rem;
+}
+
+.portfolio-links {
+  margin-top: 20px;
+  display: flex;
+  gap: 40px;
+  justify-content: center; 
+  align-items: center;     
+}
+
+.portfolio-links button {
+  background: none;
+  border: none;
+  font-family: "Dixplay", sans-serif;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #8ca3ff;
+  cursor: pointer;
+  transition: color 0.3s;
+  
+}
+
+.portfolio-links button:hover {
+  color: #fff;
+}
+
+.portfolio-links .active {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.içerikler {
+  margin-top: 40px;
+}
+
+.üçlü {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.üçlü img {
+  width: 220px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.üçlü img:hover {
+  transform: scale(1.0);
+  transition: transform 0.3s ease-in-out;
+}
+
+.çizim {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.çizim img {
+  width: 250px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.çizim img:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease-in-out;
+}
